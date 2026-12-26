@@ -1,5 +1,11 @@
 # Proyecto Semana 09 — Fichas con notas reservadas
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Descripción
 
 Una página con las fichas de las piezas de tu dominio: nombre, sala y valor. Cada pieza lleva además una **nota reservada** (un desperfecto, un préstamo, un aviso de conservación) que no debe salir cuando se envían los datos a otro sitio. La nota se guarda con una clave simbólica: no aparece en `Object.keys` ni en `JSON.stringify`, y la página solo la enseña si marcas **Ver notas reservadas**. Debajo de la lista, la **vista pública** muestra el JSON que saldría de la página, sin notas, y la cabecera suma el valor de todas las piezas.

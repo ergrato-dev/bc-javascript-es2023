@@ -1,5 +1,11 @@
 # Proyecto Semana 24 — Catálogo conectado
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Descripción
 
 El cierre de la etapa Intermedio: una aplicación completa para el catálogo de tu dominio (los objetos del cielo de un planetario, las obras de un museo...). La página lista las fichas por páginas desde una API REST, busca mientras escribes, crea, corrige y borra fichas con un formulario validado, guarda una copia local para enseñar algo al instante (también sin conexión) y dice en todo momento qué está pasando: cargando, sin resultados, con error, con la copia de hace 5 minutos.

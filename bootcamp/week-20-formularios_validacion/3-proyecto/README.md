@@ -1,5 +1,11 @@
 # Proyecto Semana 20 — Formulario de inscripción
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Descripción
 
 El formulario con el que alguien se apunta a una actividad de tu dominio: un taller del planetario, una visita guiada del museo... Pide varios tipos de datos (texto, correo, número, una lista, casillas) y ayuda a rellenarlo bien: cada error aparece junto a su campo cuando toca, con un mensaje que explica qué falta. Un resumen arriba dice cuántos errores quedan. Al enviar, el botón se desactiva hasta que responde el servidor, y si el servidor rechaza un dato (un correo ya inscrito), el error aparece en su campo.

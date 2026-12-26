@@ -1,5 +1,11 @@
 # Proyecto Semana 07 — Mapa de la colección
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Descripción
 
 Una página con las piezas de tu dominio, agrupadas por sala. Cada pieza tiene un id (`globo-lunar`), un nombre, la sala donde está y unas etiquetas. La nube de etiquetas dice cuántas piezas lleva cada una y, al pulsarlas, filtra las piezas que tienen todas las marcadas. El buscador encuentra una pieza por su id, y el formulario añade piezas nuevas sin repetir id.

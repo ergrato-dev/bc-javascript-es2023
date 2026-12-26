@@ -1,5 +1,11 @@
 # Proyecto Semana 18 — Centro de avisos
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Descripción
 
 Una página con los avisos del día de tu dominio (las incidencias de una biblioteca, los cambios de horario de un gimnasio...). Puedes marcarlos como leídos, fijarlos arriba, cerrarlos, añadir avisos nuevos y moverte por ellos con el teclado. Un registro lateral muestra cada evento que pasa por la página, y un aviso fijado no se deja cerrar.

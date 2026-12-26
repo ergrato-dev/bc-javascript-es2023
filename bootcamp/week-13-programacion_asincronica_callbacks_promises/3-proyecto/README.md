@@ -1,5 +1,11 @@
 # Proyecto Semana 13 — Panel de servicios
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Descripción
 
 Un panel que consulta los servicios de tu dominio (una taquilla, un inventario, unos sensores...) y muestra cuáles responden. Los servicios son simulados: cada uno tarda unos milisegundos en contestar y responde bien o no responde. El panel los consulta de cinco formas, y cada una enseña una herramienta de la semana: uno a uno con callbacks, en orden con una cadena de `.then()`, todos a la vez con `Promise.all`, un informe con `Promise.allSettled` y el primero que conteste con `Promise.any`. Un campo de tiempo límite usa `Promise.race` para no esperar de más.

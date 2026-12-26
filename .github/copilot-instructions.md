@@ -10,3 +10,11 @@ Resumen de lo que más se olvida:
 - Estructura de semana, SVG, navegación y checklist de cierre: secciones homónimas de `CLAUDE.md`.
 - Versiones: [`docs/stack-versions.md`](../docs/stack-versions.md). Autograding: [`docs/autograding.md`](../docs/autograding.md).
 - Sin soluciones en el repo ni catálogo de dominios: ambos viven en repos privados del instructor.
+
+<!-- uso-ia:inicio -->
+## Uso de IA e integridad académica
+
+- Toda semana nueva lleva el aviso de uso de IA en el proyecto y en la rúbrica, antes del primer `##`.
+  Copia el bloque `uso-ia` de una semana existente y ajusta los enlaces.
+- La norma está en `docs/uso-de-ia.md`. No la contradigas en enunciados ni rúbricas.
+<!-- uso-ia:fin -->

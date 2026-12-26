@@ -1,5 +1,11 @@
 # Proyecto Semana 22 — Importador de colección
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Descripción
 
 Las fichas de tu dominio (las sesiones de un planetario, las piezas de un museo...) llegan en hojas de cálculo exportadas a CSV y en archivos JSON de otros equipos. El importador las reúne en una tabla: la persona elige, arrastra o pega los archivos, la página rechaza los que no sirven, lee los demás, avisa de cada fila con errores y une los registros sin repetirlos. Al final, descarga todo en un solo CSV o JSON.

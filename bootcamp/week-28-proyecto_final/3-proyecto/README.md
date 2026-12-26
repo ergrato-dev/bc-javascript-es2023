@@ -1,5 +1,11 @@
 # Proyecto final — Catálogo completo
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Objetivo
 
 El cierre del bootcamp: una aplicación web completa para el catálogo del dominio que te asigna el instructor, escrita y comprobada como en un equipo profesional. La página carga las fichas de una API REST, busca mientras escribes, ordena por cualquier campo, pagina, resume las cifras del catálogo y crea, corrige y borra fichas con un formulario validado.

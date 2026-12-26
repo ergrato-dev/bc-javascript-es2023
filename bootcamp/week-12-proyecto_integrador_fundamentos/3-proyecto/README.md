@@ -1,5 +1,11 @@
 # Proyecto Semana 12 — Gestor de colección
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Descripción
 
 Una página para gestionar las piezas de tu dominio. El formulario añade piezas nuevas y, si un dato no vale, dice qué campo corregir y pone el cursor en él. La lista se puede buscar por nombre, filtrar por sala y ordenar por nombre o por valor, y se reparte en páginas de 4 piezas. La cabecera resume cuántas piezas hay, cuánto valen en total y cuántas hay en cada sala. Al añadir o borrar una pieza, todo se actualiza solo.

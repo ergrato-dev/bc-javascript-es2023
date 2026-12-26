@@ -1,5 +1,11 @@
 # Proyecto Semana 03 — Catálogo con clases
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Descripción
 
 Una página para gestionar un catálogo de tu dominio con varios **tipos** de elemento: cada tipo tiene un dato propio (en el ejemplo, un planeta tiene lunas y una estrella, magnitud). Puedes crear, editar el nombre y la descripción, marcar como activo o inactivo, eliminar, filtrar por tipo y estado, buscar y ver cuántos hay de cada tipo.

@@ -1,5 +1,11 @@
 # Proyecto Semana 02 — Gestor de colección de tu dominio
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Descripción
 
 Una página para gestionar una colección de elementos de tu dominio: crear, editar, eliminar, marcar como activo o inactivo, filtrar, buscar y ver estadísticas por categoría. Los datos se guardan en el navegador (`localStorage`), así que siguen ahí al recargar.

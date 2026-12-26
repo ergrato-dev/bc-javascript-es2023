@@ -1,5 +1,11 @@
 # Proyecto Semana 10 — Fichas validadas en vivo
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Descripción
 
 Una página con las fichas de las piezas de tu dominio y un formulario para añadir más. El formulario se valida **mientras escribes**: cada tecla pasa por un proxy que comprueba el campo, guarda el valor y avisa a la página, que marca el campo en verde o en rojo, enseña el error debajo y apunta el cambio en **Últimos cambios**. El botón **Añadir** solo se activa cuando todos los campos son válidos. Las piezas guardadas son de solo lectura: el botón ✏️ intenta cambiar su valor y la página muestra el error con el que el proxy lo rechaza.

@@ -1,5 +1,11 @@
 # Proyecto Semana 17 — Constructor de fichas
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Descripción
 
 Una página que construye las fichas de la colección de tu dominio (las piezas de un museo, los productos de una tienda, las rutas de un parque...). Puedes añadir fichas, destacarlas, quitarlas, buscarlas, filtrarlas por categoría y ver el HTML exacto de cada una. Cada vez que algo cambia, la página reutiliza las fichas que no han cambiado y te dice cuántas ha creado, reutilizado y quitado.

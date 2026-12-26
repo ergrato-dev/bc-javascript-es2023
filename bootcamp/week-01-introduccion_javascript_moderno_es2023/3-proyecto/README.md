@@ -1,5 +1,11 @@
 # Proyecto Semana 01 — Ficha interactiva de tu dominio
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Descripción
 
 Una página que muestra la ficha de una entidad de tu dominio: título, ubicación, descripción, una lista de elementos con su nivel y unas estadísticas. Tiene tres botones: mostrar todos los elementos, cambiar entre tema claro y oscuro, y copiar un resumen al portapapeles.

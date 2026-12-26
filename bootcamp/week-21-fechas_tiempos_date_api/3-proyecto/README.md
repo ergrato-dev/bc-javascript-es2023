@@ -1,5 +1,11 @@
 # Proyecto Semana 21 — Agenda de actividades
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Descripción
 
 La agenda de las actividades de tu dominio: las sesiones de un planetario, las visitas guiadas de un museo... Un calendario mensual marca los días con actividades y el día de hoy. Debajo, cada actividad del mes aparece con su fecha completa, su hora, cuánto falta («mañana», «dentro de 4 días») y su estado: terminada, en curso, pronto o próxima. Un selector muestra las horas en otra zona horaria, y un formulario añade actividades nuevas y rechaza las fechas que no existen.

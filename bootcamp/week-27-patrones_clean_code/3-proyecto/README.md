@@ -1,5 +1,11 @@
 # Proyecto — Refactorización de código legacy
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Objetivo
 
 Heredas `report()`, la función que escribe el informe del catálogo. Funciona, pero tiene casi todos los olores de la [teoría 05](../1-teoria/05-refactorizar-y-herramientas.md#1-code-smells): seis parámetros posicionales, nombres de una letra, `var`, `==`, todo en una función de más de 40 líneas y un *callback* para avisar del resumen. Tu trabajo es **escribir la versión limpia** en `src/logic.js`: funciones pequeñas con nombre, estrategias de orden, un emisor de eventos y una fábrica que lo junta todo. Con las fichas del dominio que te asigna el instructor.

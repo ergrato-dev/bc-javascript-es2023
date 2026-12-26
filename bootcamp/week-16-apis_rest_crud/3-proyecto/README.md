@@ -1,5 +1,11 @@
 # Proyecto Semana 16 — Panel de la colección
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Descripción
 
 Un panel para gestionar la colección de tu dominio (las obras de un museo, los productos de una tienda, las rutas de un parque...) a través de una API REST con páginas y con inicio de sesión. Cualquiera puede ver las fichas, buscarlas mientras escribe, ordenarlas y pasar de página; para crear, editar o borrar hay que iniciar sesión. La página muestra en todo momento en qué estado está la lista (cargando, vacía, con datos o con error), marca los campos que la API rechaza y borra al instante, volviendo atrás si la API no lo permite.

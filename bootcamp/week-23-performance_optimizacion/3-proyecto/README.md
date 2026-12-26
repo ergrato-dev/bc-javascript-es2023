@@ -1,5 +1,11 @@
 # Proyecto Semana 23 — Buscador rápido del catálogo
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Descripción
 
 El catálogo de tu dominio (los objetos del cielo de un planetario, las obras de un museo...) tiene miles de fichas, y la persona quiere encontrarlas escribiendo. Un buscador ingenuo recorre y limpia todas las fichas con cada tecla y pinta miles de resultados de golpe: la página se atasca. El tuyo prepara un índice al cargar, espera a que la persona deje de escribir, recuerda las búsquedas ya hechas, pinta los resultados por páginas a medida que se baja y mide lo que tarda cada búsqueda.

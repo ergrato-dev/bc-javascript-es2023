@@ -1,5 +1,11 @@
 # Proyecto Semana 15 — Cliente del catálogo
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Descripción
 
 Una página que gestiona el catálogo de tu dominio (las obras de una colección, los productos de una tienda, las rutas de un parque...) a través de una API REST. Desde la página se buscan fichas por nombre, se abre una por su id, se crean, se edita su detalle y se borran. Cada acción es una petición `fetch` real a un servidor que corre en tu equipo, y cada fallo (una ficha que no existe, un formulario incompleto, el servidor apagado o demasiado lento) se muestra con un mensaje claro.

@@ -1,5 +1,11 @@
 # Proyecto Semana 04 — Catálogo modular
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Descripción
 
 Una página para el catálogo de tu dominio, repartida en cuatro módulos: añades elementos escribiendo una sola línea de texto, filtras por categoría, buscas por nombre o etiqueta, y las estadísticas se cargan con un `import()` dinámico solo cuando las pides.

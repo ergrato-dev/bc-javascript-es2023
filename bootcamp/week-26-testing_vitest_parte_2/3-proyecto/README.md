@@ -1,5 +1,11 @@
 # Proyecto — Tests del cliente asíncrono
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Objetivo
 
 Escribir los tests de un módulo asíncrono que habla con la API de un catálogo: peticiones con errores HTTP (`requestJson`), reintentos con espera creciente (`withRetry`), límite de tiempo (`withTimeout`), caché con caducidad (`createCache`), `debounce`, el cliente de la API (`createCatalogClient`) y un sondeo periódico (`createPoller`). Las funciones ya están escritas y funcionan; **tu trabajo son los tests**: unitarios con dobles y reloj falso, y de integración contra el servidor de verdad, con las fichas del dominio que te asigna el instructor.

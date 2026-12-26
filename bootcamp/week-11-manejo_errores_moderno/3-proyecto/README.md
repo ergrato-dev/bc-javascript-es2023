@@ -1,5 +1,11 @@
 # Proyecto Semana 11 — Importador de fichas
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Descripción
 
 Una página que importa las piezas de tu dominio desde un texto JSON y las guarda en un servidor simulado. Al pulsar **Importar**, cada pieza se valida por separado: las buenas pasan a la lista y las malas aparecen en **Piezas rechazadas** con el campo y el motivo, sin detener el resto. Si el texto ni siquiera es JSON, la página lo dice con un mensaje claro y la consola guarda el error completo. Al pulsar **Guardar**, la página reintenta cuando el servidor falla por un problema pasajero (503) y se rinde a la primera cuando el servidor rechaza los datos (400). **Intentos** cuenta lo que pasó en cada uno.

@@ -1,5 +1,11 @@
 # Proyecto Semana 05 — Explorador de colección
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Descripción
 
 Una página para explorar una colección de elementos de tu dominio: filtrar por etiqueta, ordenar por nombre, por año o por los más recientes, ver cuántos elementos hay de cada categoría y cuál es el último que se añadió. También puedes añadir y eliminar elementos.

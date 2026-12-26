@@ -1,5 +1,11 @@
 # Proyecto Semana 06 — Registro de fichas
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Descripción
 
 Una página para registrar fichas de tu dominio: cada ficha tiene un código (`PLA-0001`), un nombre, el correo de quien la lleva, una fecha y unas notas donde las etiquetas se marcan con `#`. El formulario valida lo que escribes, el buscador encuentra una ficha por su código y el selector filtra por etiqueta.

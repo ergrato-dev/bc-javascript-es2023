@@ -83,3 +83,11 @@ week-NN-slug_con_guiones_bajos/
 3. `./scripts/generar-navegacion.sh NN`, `./scripts/verificar-enlaces.sh` y `node scripts/validate-svg.js` terminan sin errores.
 4. La semana queda con ✅ en `bootcamp/README.md` y en la tabla de progreso de `docs/plan-estudios.md`, y sus hallazgos cerrados en `AUDIT.md`.
 5. Commit y push del bootcamp y, por separado, de `bc-instructor` (solo la carpeta `bc-javascript-es2023`).
+
+<!-- uso-ia:inicio -->
+## Uso de IA e integridad académica
+
+- Toda semana nueva lleva el aviso de uso de IA en el proyecto y en la rúbrica, antes del primer `##`.
+  Copia el bloque `uso-ia` de una semana existente y ajusta los enlaces.
+- La norma está en `docs/uso-de-ia.md`. No la contradigas en enunciados ni rúbricas.
+<!-- uso-ia:fin -->

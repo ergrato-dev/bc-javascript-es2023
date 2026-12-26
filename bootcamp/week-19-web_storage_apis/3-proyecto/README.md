@@ -1,5 +1,11 @@
 # Proyecto Semana 19 — Cuaderno persistente
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Descripción
 
 Un cuaderno de tu dominio (las observaciones de un planetario, las piezas que restaura un museo...) que **recuerda** lo que haces. Puedes añadir entradas, marcarlas como favoritas y borrarlas; al recargar o volver otro día, todo sigue ahí. Mientras escribes una entrada, el formulario se guarda como borrador y sobrevive a la recarga. Si abres el cuaderno en dos pestañas, lo que cambias en una aparece en la otra.

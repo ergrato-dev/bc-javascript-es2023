@@ -1,5 +1,11 @@
 # Proyecto Semana 08 — Catálogo por páginas
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Descripción
 
 Una página con las piezas de tu dominio ordenadas por nombre y repartidas en páginas. Eliges cuántas piezas ver por página (3, 4 o 6) y filtras por sala; los botones **Anterior** y **Siguiente** cambian de página y se desactivan en los extremos. Cada pieza recibe un id (`PLA-001`, `PLA-002`...) de un generador, y el formulario añade piezas nuevas con el siguiente id.

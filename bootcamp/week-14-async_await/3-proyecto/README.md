@@ -1,5 +1,11 @@
 # Proyecto Semana 14 — Explorador de catálogo
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Descripción
 
 Una página que pide las fichas del catálogo de tu dominio (las obras de una colección, los productos de una tienda, las rutas de un parque...) a un servidor simulado. Cada ficha tarda unos milisegundos en llegar, y algunas peticiones fallan porque la ficha no existe o porque el servidor está ocupado. La página las pide de seis formas, y cada una usa una herramienta de la semana: en orden con un `await` detrás de otro, todas a la vez con `Promise.all`, solo las que existan con `Promise.allSettled`, con reintentos, por páginas con un generador asíncrono y buscando por nombre con un `for await` que se detiene al encontrar la ficha.
